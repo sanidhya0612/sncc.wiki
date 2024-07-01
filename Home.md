@@ -7,6 +7,6 @@
 ![img](https://i.ibb.co/s2grRzx/20240630-130620.jpg)
 ![img](https://i.ibb.co/5B7DGhX/20240630-130700.jpg)
 ![img](https://i.imghippo.com/files/UUXIt1719813866.jpg)
-![img](https://www.imghippo.com/i/JuVQA1719813943.jpg)
-![img](https://www.imghippo.com/i/Q88WI1719813980.jpg)
+![img](https://i.imghippo.com/files/JuVQA1719813943.jpg)
+![img](https://i.imghippo.com/files/Q88WI1719813980.jpg)
 ![img](https://i.ibb.co/s2grRzx/20240630-130620.jpg)
